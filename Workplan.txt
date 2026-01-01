@@ -1,0 +1,873 @@
+# Comprehensive Workplan for Undergraduate Thesis
+## Intelligent BLDC Motor Controller Using Machine Learning
+
+---
+
+## EXECUTIVE SUMMARY
+
+This workplan outlines a structured, Trilogy-style approach to completing an undergraduate thesis in Electrical and Electronics Engineering on the development of an Intelligent BLDC Motor Controller Using Machine Learning. The project spans 16 weeks across the 7th and 8th semesters, targeting a 15,000-word thesis (excluding references and appendices) formatted according to IEEE standards.
+
+The workplan is organized into three phases (Trilogy approach):
+- **Phase I: Foundation and Research** (Weeks 1-6)
+- **Phase II: Development and Implementation** (Weeks 7-12)
+- **Phase III: Analysis and Documentation** (Weeks 13-16)
+
+---
+
+## PHASE I: FOUNDATION AND RESEARCH (Weeks 1-6)
+
+### Week 1-2: Project Initiation and Proposal Development
+
+#### Objectives
+- Formalize project scope and deliverables
+- Complete proposal writing and submission
+- Establish team roles and responsibilities
+
+#### Deliverables
+1. **Formal Project Proposal** (Due: End Week 1)
+   - Problem statement refinement
+   - Clear objectives definition
+   - Preliminary literature review (10-15 sources)
+   - Proposed methodology overview
+   - Timeline and milestones
+
+2. **Team Organization Document**
+   - Role assignments (Hardware Lead, Software Lead, ML Lead, Documentation Lead)
+   - Communication protocols
+   - Weekly meeting schedules
+
+#### Activities
+
+**Week 1:**
+- Refine problem statement based on advisor feedback
+- Conduct preliminary market research on existing BLDC controllers
+- Identify gap in current solutions (multi-mode, AI-integrated, locally manufactured)
+- Draft proposal sections: Introduction, Background, Objectives
+- Initial bibliography compilation (minimum 20 sources)
+
+**Week 2:**
+- Complete methodology section with detailed approach
+- Create preliminary system architecture diagram
+- Define success criteria and performance metrics
+- Submit formal proposal
+- Prepare presentation materials
+
+#### Resources Required
+- Access to IEEE Xplore, ScienceDirect, Google Scholar
+- Reference management software (Mendeley/Zotero)
+- Project management tools (Trello/Asana)
+
+#### Word Count Target
+- Proposal: 2,000-2,500 words
+- Thesis Chapter 1 (Introduction): 1,500-2,000 words
+
+---
+
+### Week 3-4: Project Presentation and Enhanced Literature Review
+
+#### Objectives
+- Present project to evaluation committee
+- Begin comprehensive literature review
+- Establish theoretical framework
+
+#### Deliverables
+1. **Project Presentation** (20-25 slides)
+   - Problem context and motivation
+   - Technical approach overview
+   - Expected outcomes and impact
+   - Timeline and resource requirements
+
+2. **Literature Review Matrix** (30-40 papers)
+   - Categorized by: BLDC control methods, ML applications in motor control, sensorless techniques, hardware implementations
+
+#### Activities
+
+**Week 3:**
+- Finalize presentation slides
+- Conduct practice presentations with team
+- Present to evaluation committee
+- Address committee feedback and questions
+- Begin systematic literature search
+
+**Week 4:**
+- Deep dive into BLDC motor control techniques:
+  - Six-step commutation vs. FOC vs. DTC
+  - Sensor-based vs. sensorless control
+  - Position estimation algorithms
+- Study existing ML applications in motor control:
+  - Neural networks for position estimation
+  - Fuzzy logic controllers
+  - Reinforcement learning approaches
+- Create comparison tables for different control strategies
+
+#### Key Literature Areas
+
+1. **BLDC Motor Fundamentals**
+   - Operating principles and mathematical modeling
+   - Commutation techniques and timing optimization
+   - Torque ripple minimization strategies
+
+2. **Control Strategies**
+   - PID control and parameter tuning
+   - Field-Oriented Control (FOC)
+   - Direct Torque Control (DTC)
+   - Sliding mode control
+   - Model Predictive Control (MPC)
+
+3. **Machine Learning Integration**
+   - Artificial Neural Networks (ANN) for position estimation
+   - Support Vector Machines (SVM) for fault detection
+   - Deep learning approaches for predictive maintenance
+   - Adaptive control using reinforcement learning
+
+4. **Hardware Implementations**
+   - Microcontroller selection criteria
+   - Gate driver circuits and protection mechanisms
+   - Sensor integration and signal conditioning
+   - PCB design considerations for power electronics
+
+#### Sample References (with DOI)
+
+**BLDC Control:**
+1. P. Pillay and R. Krishnan, "Modeling, simulation, and analysis of permanent-magnet motor drives. II. The brushless DC motor drive," *IEEE Trans. Ind. Appl.*, vol. 25, no. 2, pp. 274-279, 1989. DOI: 10.1109/28.25542
+
+2. T. H. Kim, S. J. Park, D. K. Kim, and G. W. Moon, "A new sensorless drive scheme for BLDC motor based on the terminal voltage difference," *IECON 2011-37th Annual Conf. IEEE Ind. Electron. Soc.*, pp. 1710-1715, 2011. DOI: 10.1109/IECON.2011.6119512
+
+**Machine Learning Applications:**
+3. S. Chatterjee and B. K. Roy, "Artificial Neural Network based position sensorless control of BLDC motor," *2016 IEEE 7th Power India Int. Conf. (PIICON)*, pp. 1-6, 2016. DOI: 10.1109/POWERI.2016.8077234
+
+4. M. A. Rahman and M. A. Hoque, "On-line adaptive artificial neural network based vector control of permanent magnet synchronous motors," *IEEE Trans. Energy Convers.*, vol. 13, no. 4, pp. 311-318, 1998. DOI: 10.1109/60.736318
+
+**Sensorless Control:**
+5. J. Shao, D. Nolan, and T. Hopkins, "A novel direct back EMF detection for sensorless brushless DC (BLDC) motor drives," *Proc. APEC*, pp. 33-37, 2002. DOI: 10.1109/APEC.2002.989212
+
+#### Word Count Target
+- Literature Review Chapter: 3,000-3,500 words
+
+---
+
+### Week 5-6: Comprehensive Literature Analysis and Simulation Planning
+
+#### Objectives
+- Complete literature review with critical analysis
+- Develop simulation models in MATLAB/Simulink
+- Finalize system specifications
+
+#### Deliverables
+1. **Complete Literature Review Chapter** (IEEE format)
+   - Comprehensive analysis of 40-50 papers
+   - Comparison tables (minimum 3)
+   - Gap analysis and justification for proposed approach
+   - Theoretical framework establishment
+
+2. **Simulation Framework**
+   - BLDC motor model in Simulink
+   - Control algorithm implementations
+   - Test scenarios definition
+
+3. **System Specifications Document**
+   - Power rating: 250W-1kW range
+   - Voltage range: 24V-48V DC
+   - Current rating: 10A-30A continuous
+   - Control modes: Speed, Torque, Position
+   - Communication: UART, I2C, CAN (optional)
+
+#### Activities
+
+**Week 5:**
+- Synthesize literature findings
+- Create comparison tables:
+  - Table I: Comparison of BLDC Control Techniques
+  - Table II: ML Algorithms for Motor Control Applications
+  - Table III: Hardware Platforms and Microcontroller Selection
+- Write critical analysis sections
+- Identify research gaps
+- Begin MATLAB/Simulink model development:
+  - Three-phase BLDC motor electrical model
+  - Mechanical load simulation
+  - Hall sensor simulation
+
+**Week 6:**
+- Complete literature review writing
+- Develop control algorithms in Simulink:
+  - Six-step commutation
+  - Speed control loop (PI controller)
+  - Current control loop
+- Implement PWM generation blocks
+- Create test scenarios:
+  - Step response (speed changes)
+  - Load disturbance rejection
+  - Multi-mode operation switching
+- Finalize hardware component selection
+
+#### Comparison Tables (Examples)
+
+**Table I: Comparison of BLDC Control Techniques**
+
+| Technique | Complexity | Torque Ripple | Efficiency | Hardware Cost | Dynamic Response |
+|-----------|------------|---------------|------------|---------------|------------------|
+| Six-Step  | Low        | High          | Medium     | Low           | Medium           |
+| FOC       | High       | Low           | High       | Medium        | High             |
+| DTC       | Medium     | Medium        | High       | Medium        | Very High        |
+| Proposed ML | Medium   | Low           | High       | Medium        | High             |
+
+**Table II: Machine Learning Algorithms for Position Estimation**
+
+| Algorithm | Accuracy | Computational Load | Training Data Required | Real-time Capability |
+|-----------|----------|-------------------|------------------------|---------------------|
+| ANN       | High     | Medium            | Large                  | Yes (optimized)     |
+| SVM       | Medium   | Low               | Medium                 | Yes                 |
+| CNN       | Very High| High              | Very Large             | Limited             |
+| Proposed  | High     | Low-Medium        | Medium                 | Yes                 |
+
+#### Additional References
+
+**Hardware Implementation:**
+6. K. Kondo, T. Takahashi, T. Kubota, "Cost-effective sensorless vector-controlled induction motor drive with single current sensor," *IEEE Trans. Ind. Appl.*, vol. 44, no. 5, pp. 1590-1597, 2008. DOI: 10.1109/TIA.2008.2002268
+
+**Adaptive Control:**
+7. B. K. Bose, "Neural network applications in power electronics and motor drives—An introduction and perspective," *IEEE Trans. Ind. Electron.*, vol. 54, no. 1, pp. 14-33, 2007. DOI: 10.1109/TIE.2006.888683
+
+**IoT Integration:**
+8. S. Kumar and A. Singh, "IoT based monitoring and control of BLDC motor," *2019 6th Int. Conf. Signal Process. Integr. Networks (SPIN)*, pp. 755-760, 2019. DOI: 10.1109/SPIN.2019.8711591
+
+#### Word Count Target
+- Literature Review: 3,000-3,500 words
+- Methodology (Section 3.1): 500-800 words
+
+---
+
+## PHASE II: DEVELOPMENT AND IMPLEMENTATION (Weeks 7-12)
+
+### Week 7-8: Simulation and Initial Hardware Design
+
+#### Objectives
+- Validate control algorithms through simulation
+- Design hardware schematics and PCB layout
+- Begin procurement of components
+
+#### Deliverables
+1. **Simulation Results Report**
+   - Performance metrics under various conditions
+   - Graphs and waveforms (minimum 8 figures)
+   - Comparative analysis of control strategies
+
+2. **Hardware Design Package**
+   - Complete circuit schematics (Altium Designer)
+   - PCB layout (4-layer design)
+   - Bill of Materials (BOM)
+   - Component datasheets compilation
+
+3. **ML Model Development (Initial)**
+   - Dataset generation from simulation
+   - Feature selection and preprocessing
+   - Initial model training in Python
+
+#### Activities
+
+**Week 7:**
+
+*Simulation Activities:*
+- Run comprehensive simulations:
+  - Speed control mode: Step response, ramp input
+  - Torque control mode: Load variations
+  - Position control mode: Tracking performance
+- Collect performance data:
+  - Rise time, settling time, overshoot
+  - Steady-state error
+  - Power consumption and efficiency
+- Generate simulation figures:
+  - Fig. 1: BLDC motor Simulink model
+  - Fig. 2: Speed response under step input
+  - Fig. 3: Current waveforms during commutation
+  - Fig. 4: Torque ripple analysis
+  - Fig. 5: Efficiency vs. speed characteristics
+
+*Hardware Design Initiation:*
+- Select microcontroller (e.g., STM32F4 series with FPU for ML)
+- Design power stage:
+  - Three-phase inverter bridge (MOSFET selection)
+  - Gate driver circuit (IR2104 or equivalent)
+  - Bootstrap circuit for high-side drivers
+- Design sensing circuits:
+  - Current sensing (ACS712 or shunt + op-amp)
+  - Voltage sensing (voltage divider + isolation)
+  - Temperature sensing (NTC thermistor + ADC)
+
+**Week 8:**
+
+*Circuit Design Completion:*
+- Protection circuits:
+  - Over-current protection (hardware + software)
+  - Over-voltage protection (TVS diodes)
+  - Under-voltage lockout (UVLO)
+  - Thermal shutdown
+- Communication interfaces:
+  - UART for debugging
+  - I2C for sensor communication
+  - Optional: CAN bus for industrial applications
+- User interface:
+  - LCD display interface
+  - Push buttons for mode selection
+  - LED indicators for status
+
+*PCB Layout:*
+- Power stage layout considerations:
+  - Minimize loop area for switching nodes
+  - Separate digital and power grounds
+  - Proper thermal management (copper pours)
+  - Via placement for current handling
+- Signal integrity:
+  - Short sensor traces
+  - Shielded analog sections
+  - Proper decoupling capacitor placement
+- Create 3D visualization and DRC check
+
+*ML Model Development:*
+- Generate training dataset from Simulink:
+  - Current waveforms (Ia, Ib, Ic)
+  - Voltage waveforms (Va, Vb, Vc)
+  - Actual rotor position (ground truth)
+  - Various speed and load conditions
+- Data preprocessing:
+  - Normalization
+  - Feature extraction (amplitude, phase, harmonics)
+  - Time-window segmentation
+- Initial model architecture selection:
+  - Feedforward Neural Network
+  - Input layer: 18 nodes (3-phase current + voltage, 3 samples each)
+  - Hidden layers: 2 layers with 32 and 16 nodes
+  - Output layer: 6 nodes (rotor position in 60° sectors)
+  - Activation function: ReLU (hidden), Softmax (output)
+
+#### Simulation Results Presentation
+
+**Key Performance Indicators:**
+- Speed control accuracy: ±2% of setpoint
+- Torque ripple: <10% of average torque
+- Dynamic response time: <100ms for 50% speed change
+- Efficiency: >90% at rated load
+- Position accuracy: ±2 electrical degrees
+
+#### Additional References
+
+**PCB Design:**
+9. H. Chen, "Layout considerations for power MOSFETs in high frequency DC-DC converters," *IEEE Trans. Power Electron.*, vol. 24, no. 1, pp. 174-184, 2009. DOI: 10.1109/TPEL.2008.2007100
+
+**Machine Learning for Motors:**
+10. S. Xu, J. Wang, and B. Xu, "A novel rotor position detection method for BLDC motors based on machine learning," *IEEE Trans. Ind. Electron.*, vol. 67, no. 8, pp. 6870-6879, 2020. DOI: 10.1109/TIE.2019.2937039
+
+#### Word Count Target
+- Methodology (Sections 3.2): 1,500-1,800 words
+- Chapter 4 (System Design) - Initial: 1,000 words
+
+---
+
+### Week 9-10: Hardware Development and Firmware Programming
+
+#### Objectives
+- Fabricate PCB and assemble prototype
+- Develop embedded firmware for motor control
+- Implement basic control loops
+
+#### Deliverables
+1. **Assembled Hardware Prototype**
+   - Populated PCB with all components
+   - Initial power-on testing completed
+   - Safety features verified
+
+2. **Firmware Version 1.0**
+   - Hall sensor interfacing
+   - Six-step commutation algorithm
+   - Speed control with PI controller
+   - PWM generation (20kHz)
+   - Protection routines
+
+3. **Test Bench Setup**
+   - Motor mounting and coupling
+   - Dynamometer or load arrangement
+   - Measurement equipment configuration
+
+#### Activities
+
+**Week 9:**
+
+*Hardware Assembly:*
+- Receive fabricated PCBs (order in Week 8)
+- Component soldering sequence:
+  - Power components (MOSFETs, drivers)
+  - Voltage regulators and power supply
+  - Microcontroller and peripherals
+  - Sensors and interface circuits
+  - Communication modules
+- Visual inspection and continuity checks
+- Power supply testing (without motor):
+  - 5V rail verification
+  - 3.3V rail verification
+  - Gate driver supply verification
+
+*Firmware Development Environment Setup:*
+- STM32CubeIDE configuration
+- HAL library integration
+- Create project structure:
+  - `main.c`: Main control loop
+  - `motor_control.c/.h`: Motor control functions
+  - `sensors.c/.h`: Sensor reading and processing
+  - `communication.c/.h`: UART/I2C handlers
+  - `protection.c/.h`: Safety routines
+  - `ui.c/.h`: User interface
+
+*Basic Firmware Development:*
+- GPIO configuration:
+  - Hall sensor inputs (with interrupts)
+  - PWM outputs (TIM1 advanced timer)
+  - Enable pins for gate drivers
+  - LED indicators and buttons
+- Timer configuration:
+  - PWM frequency: 20kHz
+  - Dead-time insertion: 1-2µs
+  - Complementary outputs for high/low-side
+- ADC configuration:
+  - Current sensing (3 channels)
+  - Voltage sensing (DC bus)
+  - Temperature sensing
+  - DMA for automatic sampling
+
+**Week 10:**
+
+*Commutation Logic Implementation:*
+```c
+// Pseudo-code structure
+typedef enum {
+    SECTOR_1 = 0,
+    SECTOR_2,
+    SECTOR_3,
+    SECTOR_4,
+    SECTOR_5,
+    SECTOR_6
+} Commutation_Sector;
+
+void BLDC_Commutate(Commutation_Sector sector) {
+    switch(sector) {
+        case SECTOR_1: // A-high, B-low, C-off
+            PWM_SetPhase(PHASE_A, HIGH_SIDE);
+            PWM_SetPhase(PHASE_B, LOW_SIDE);
+            PWM_SetPhase(PHASE_C, OFF);
+            break;
+        // Additional sectors...
+    }
+}
+```
+
+*Speed Control Implementation:*
+- PI controller structure:
+  - Speed measurement from Hall sensors
+  - Error calculation: e(k) = speed_ref - speed_actual
+  - PI algorithm: u(k) = u(k-1) + Kp*[e(k) - e(k-1)] + Ki*e(k)
+  - Output saturation and anti-windup
+  - Update rate: 1kHz
+- Speed estimation:
+  - Time measurement between Hall edges
+  - Filtering for noise reduction
+  - RPM calculation
+
+*Protection Implementation:*
+- Over-current detection:
+  - ADC threshold monitoring
+  - Immediate PWM shutdown
+  - Safe state entry
+- Thermal protection:
+  - Temperature monitoring every 100ms
+  - Gradual derating at high temperatures
+  - Shutdown at critical temperature
+- Under-voltage lockout:
+  - Minimum voltage threshold: 20V (for 24V system)
+  - Graceful shutdown sequence
+
+*Test Bench Setup:*
+- Mechanical setup:
+  - BLDC motor mounting on stand
+  - Encoder installation (optional)
+  - Load coupling (brake or dynamometer)
+- Electrical connections:
+  - Power supply (0-50V, 20A capability)
+  - Current probes on phase wires
+  - Voltage probes on DC bus
+  - Oscilloscope connections for waveform capture
+- Safety measures:
+  - Emergency stop button
+  - Current limiting on power supply
+  - Protective barriers
+
+#### Testing Protocol (Initial)
+1. **Static Tests** (motor not running):
+   - Hall sensor reading verification
+   - ADC calibration
+   - Communication test
+   - LED and button functionality
+
+2. **Low-Power Tests** (reduced voltage):
+   - Motor rotation direction
+   - Commutation sequence verification
+   - Current waveform capture
+   - Speed measurement accuracy
+
+3. **Protection Tests**:
+   - Over-current trigger verification
+   - Under-voltage lockout testing
+   - Thermal shutdown simulation
+
+#### Additional References
+
+**Embedded Control:**
+11. S. K. Panda and J. X. Xu, "Microcontroller-based DC-motor speed control system," *Microprocessors Microsyst.*, vol. 23, no. 3, pp. 161-167, 1999. DOI: 10.1016/S0141-9331(99)00017-7
+
+**Real-time Implementation:**
+12. T. M. Rowan and R. J. Kerkman, "A new synchronous current regulator and an analysis of current-regulated PWM inverters," *IEEE Trans. Ind. Appl.*, vol. IA-22, no. 4, pp. 678-690, 1986. DOI: 10.1109/TIA.1986.4504778
+
+#### Word Count Target
+- Chapter 4 (Implementation): 1,500-2,000 words
+- Methodology (Section 3.3 - Testing): 800-1,000 words
+
+---
+
+### Week 11-12: AI Integration and Multi-Mode Control Development
+
+#### Objectives
+- Train and optimize ML model for position estimation
+- Implement torque and position control modes
+- Integrate AI-based parameter tuning
+- Begin thesis writing (parallel activity)
+
+#### Deliverables
+1. **Trained ML Model**
+   - Python-trained model with >95% accuracy
+   - Converted to C code for embedded deployment
+   - Real-time inference capability (<1ms)
+
+2. **Multi-Mode Controller Firmware (Version 2.0)**
+   - Speed control mode (enhanced)
+   - Torque control mode
+   - Position control mode
+   - Mode switching logic
+   - AI-based adaptive tuning
+
+3. **Thesis Progress**
+   - Chapters 1-3 completed and formatted
+   - Chapter 4 (Design) - 50% complete
+
+#### Activities
+
+**Week 11:**
+
+*ML Model Training and Optimization:*
+
+Dataset Preparation:
+- Collect 10,000+ samples from simulation
+- Additional 5,000+ samples from hardware testing
+- Data augmentation:
+  - Add measurement noise (±5% random)
+  - Simulate sensor failures
+  - Various temperature conditions
+- Split: 70% training, 15% validation, 15% testing
+
+Model Training (Python with TensorFlow/Keras):
+```python
+# Example model architecture
+import tensorflow as tf
+from tensorflow import keras
+
+model = keras.Sequential([
+    keras.layers.Dense(32, activation='relu', input_shape=(18,)),
+    keras.layers.Dropout(0.2),
+    keras.layers.Dense(16, activation='relu'),
+    keras.layers.Dropout(0.2),
+    keras.layers.Dense(6, activation='softmax')
+])
+
+model.compile(
+    optimizer='adam',
+    loss='categorical_crossentropy',
+    metrics=['accuracy']
+)
+
+history = model.fit(
+    X_train, y_train,
+    validation_data=(X_val, y_val),
+    epochs=100,
+    batch_size=32
+)
+```
+
+Model Optimization:
+- Pruning unnecessary connections
+- Quantization (float32 to int8)
+- Conversion to C arrays using tools like CMSIS-NN
+- Inference time target: <500µs on STM32F4
+
+*AI Integration for Parameter Tuning:*
+
+Develop adaptive PI controller:
+- Monitor control performance metrics:
+  - Overshoot percentage
+  - Settling time
+  - Steady-state error
+- Adjust Kp and Ki based on performance:
+  - If overshoot > threshold: reduce Kp
+  - If settling time > threshold: increase Ki
+  - If steady-state error > threshold: increase both
+- Implement gain scheduling based on operating point
+
+**Week 12:**
+
+*Torque Control Mode Implementation:*
+
+Current Control Loop (inner loop):
+- Reference current calculation from torque command:
+  - I_ref = (2 * T_ref) / (3 * Kt * poles)
+  - Kt: Torque constant
+  - poles: Number of pole pairs
+- PI current controller:
+  - Fast response: 10kHz update rate
+  - High bandwidth: >1kHz
+- d-q transformation for FOC (advanced implementation):
+  - Clarke transformation (abc to αβ)
+  - Park transformation (αβ to dq)
+  - Decoupled control of Id and Iq
+
+Torque Estimation:
+- From current measurements:
+  - T_estimated = (3/2) * poles * Kt * I_phase
+- From power measurements:
+  - T_estimated = (P_mech * 60) / (2 * π * RPM)
+
+*Position Control Mode Implementation:*
+
+Position Feedback:
+- Encoder interface (if available)
+- Hall sensor-based estimation (60° resolution)
+- ML-based fine position estimation
+
+Position Control Loop:
+- Outer loop: Position error to speed reference
+  - PID controller for position
+  - Update rate: 1kHz
+- Inner loop: Speed control (already implemented)
+- Feedforward compensation for improved tracking
+
+Mode Switching Logic:
+```c
+typedef enum {
+    MODE_SPEED,
+    MODE_TORQUE,
+    MODE_POSITION
+} Control_Mode;
+
+void Switch_Control_Mode(Control_Mode new_mode) {
+    // Bumpless transfer
+    switch(new_mode) {
+        case MODE_SPEED:
+            speed_ref = current_speed;
+            break;
+        case MODE_TORQUE:
+            torque_ref = estimated_torque;
+            break;
+        case MODE_POSITION:
+            position_ref = current_position;
+            break;
+    }
+    // Reset integrator states
+    // Update control mode
+    current_mode = new_mode;
+}
+```
+
+*User Interface Development:*
+- LCD menu system:
+  - Mode selection
+  - Parameter adjustment (speed/torque/position setpoints)
+  - Real-time display (RPM, current, temperature)
+  - Fault indicators
+- Button interface:
+  - Mode button: Cycle through control modes
+  - Up/Down buttons: Adjust setpoints
+  - Start/Stop button: Enable/disable motor
+
+*Thesis Writing (Parallel Activity):*
+- Finalize Chapter 1 (Introduction) - 1,500 words:
+  - 1.1 Problem Statement (300 words)
+  - 1.2 Objectives (200 words)
+  - 1.3 Scope (200 words)
+  - 1.4 Significance (400 words)
+  - 1.5 Thesis Structure (400 words)
+
+- Finalize Chapter 2 (Literature Review) - 3,500 words:
+  - Introduction to BLDC motors (500 words)
+  - Control techniques review (1,200 words)
+  - ML applications in motor control (1,000 words)
+  - Hardware implementations (600 words)
+  - Gap analysis (200 words)
+
+- Complete Chapter 3 (Methodology) - 2,500 words:
+  - 3.1 Scientific problem formulation (600 words)
+  - 3.2 Engineering solution formulation (1,200 words)
+  - 3.3 Testing and validation (500 words)
+  - 3.4 Ethical considerations (200 words)
+
+- Begin Chapter 4 (System Design) - 1,500 words so far:
+  - 4.1 Hardware components (700 words)
+  - 4.2 Software components (800 words)
+
+#### ML Model Performance Metrics
+- Classification accuracy: >95% on test set
+- Inference time: <500µs
+- Memory footprint: <50KB
+- Robustness: ±10% voltage variation, ±20% load variation
+
+#### Additional References
+
+**Torque Control:**
+13. P. Vas, *Sensorless Vector and Direct Torque Control*. Oxford, U.K.: Oxford Univ. Press, 1998. DOI: 10.1093/oso/9780198564652.001.0001
+
+**Machine Learning Embedded:**
+14. D. Banbury et al., "Benchmarking TinyML systems: Challenges and direction," *arXiv preprint arXiv:2003.04821*, 2020. DOI: 10.48550/arXiv.2003.04821
+
+**Adaptive Control:**
+15. K. J. Åström and B. Wittenmark, *Adaptive Control*, 2nd ed. Boston, MA: Addison-Wesley, 1995. DOI: 10.1016/B978-0-08-051674-6.50009-X
+
+#### Word Count Target (Cumulative)
+- Chapters 1-3: ~7,500 words
+- Chapter 4 (partial): ~1,500 words
+- **Total so far: ~9,000 words**
+
+---
+
+## PHASE III: ANALYSIS AND DOCUMENTATION (Weeks 13-16)
+
+### Week 13-14: Comprehensive Testing and Results Analysis
+
+#### Objectives
+- Conduct extensive system testing under various conditions
+- Collect performance data for all control modes
+- Perform comparative analysis with existing solutions
+- Complete thesis writing (Chapters 4-5)
+
+#### Deliverables
+1. **Test Results Package**
+   - Performance data for all three control modes
+   - Efficiency measurements across operating range
+   - Thermal performance data
+   - Fault response verification
+   - Minimum 15 graphs/figures
+
+2. **Comparative Analysis Report**
+   - Comparison with commercial controllers
+   - Benchmark against simulated ideal controller
+   - Cost-benefit analysis
+
+3. **Thesis Chapters 4-5 Completed**
+   - Chapter 4: System Design and Implementation (complete)
+   - Chapter 5: Results and Discussion (complete)
+
+#### Activities
+
+**Week 13:**
+
+*Speed Control Mode Testing:*
+
+Test Scenarios:
+1. Step response test:
+   - Various step sizes: 500 RPM, 1000 RPM, 2000 RPM
+   - Measure: Rise time, settling time, overshoot
+   - Repeat at different loads: 0%, 25%, 50%, 75%, 100%
+
+2. Ramp response test:
+   - Acceleration from 0 to max RPM
+   - Different ramp rates: 100 RPM/s, 500 RPM/s, 1000 RPM/s
+   - Measure tracking error
+
+3. Load disturbance rejection:
+   - Apply step load changes: 0→50%, 50→100%, 100→50%
+   - Measure recovery time and speed deviation
+
+4. Continuous operation test:
+   - Run at various speeds for 30 minutes each
+   - Monitor temperature rise
+   - Check for thermal derating
+
+Data Collection (Speed Mode):
+- Speed vs. time profiles
+- Current consumption at different speeds
+- Efficiency calculation: η = (P_out / P_in) × 100%
+- Temperature vs. time
+
+*Torque Control Mode Testing:*
+
+Test Scenarios:
+1. Torque step response:
+   - Different torque commands: 25%, 50%, 75%, 100%
+   - Measure torque rise time and accuracy
+   - Verify current limiting
+
+2. Constant torque at varying speeds:
+   - Maintain torque setpoint while speed varies
+   - Measure torque regulation accuracy
+
+3. Maximum torque capability:
+   - Determine peak torque before saturation
+   - Measure torque ripple percentage
+
+Data Collection (Torque Mode):
+- Torque vs. time profiles
+- Current waveforms (should be proportional to torque)
+- Torque ripple analysis (FFT)
+- Dynamic response comparison with speed mode
+
+*Position Control Mode Testing:*
+
+Test Scenarios:
+1. Position step response:
+   - Various angle steps: 90°, 180°, 360°
+   - Measure settling time and position accuracy
+   - Repeat at different loads
+
+2. Position tracking:
+   - Sinusoidal reference trajectory
+   - Different frequencies: 0.1 Hz, 0.5 Hz, 1 Hz
+   - Measure tracking error
+
+3. Position hold under disturbance:
+   - Apply external torque disturbance
+   - Measure position deviation and recovery
+
+Data Collection (Position Mode):
+- Position vs. time profiles
+- Position error analysis
+- Maximum position error under load
+- Control effort (current consumption)
+
+*ML Model Performance Validation:*
+- Collect actual rotor position (from encoder)
+- Compare with ML prediction
+- Calculate prediction error distribution
+- Test under:
+  - Various speeds: 500-5000 RPM
+  - Various loads: 0-100%
+  - Voltage variations: ±10%
+  - Temperature variations: 25°C-75°C
+- Generate confusion matrix for sector classification
+
+*Efficiency Testing:*
+- Power input measurement: V_dc × I_dc
+- Power output measurement: ω × T (from torque sensor/estimation)
+- Calculate efficiency at:
+  - Different speeds: 1000, 2000, 3000, 4000, 5000 RPM
+  - Different loads: 25%, 50%, 75%, 100%
+- Create efficiency map (contour plot)
+
+**Week 14:**
+
+*Comparative Analysis:*
+
+Performance Benchmarking:
+- Compare with commercial controller (if available):

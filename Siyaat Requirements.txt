@@ -1,0 +1,106 @@
+ 
+Title 
+ 	 Intelligent BLDC Motor Controller Using Machine Learning 
+ 	Department Electrical_Engineering 
+Designation            Associat professor  
+Advisor 	Dr. Tanveer Yazdan 	Qualification 	PhD 
+ 		Contact 	tanveer.yazdan@ee.uol.edu.pk 
+ 		Group size: 	4 
+Advisee 		 	Name: Abdul Wahid  70139528 
+Name: Muti ur Rauf   70136943 
+Name: Arslan Nawaz 70138386 
+Name: Minahil Malik 70138661 
+Area(s) 	Power Electronics, Electrical Machines, Control Systems, Embedded Systems, Instruments & Measurements, Machine Learning. 
+Motivation 	In Pakistan, most BLDC motor controllers are imported from other countries, which makes them expensive and difficult to find. This increases project costs and limits opportunities for students, researchers, and local industries. Our motivation is to design a smart and low-cost BLDC motor controller that can be made in Pakistan. This will reduce import needs, save money, and support local manufacturing. It will also help engineers and students learn advanced motor control using artificial intelligence for applications like electric vehicles, robotics, and industrial machines. 
+Problem Statement 	Currently, different types of controllers are required for BLDC motors depending on the application, such as speed control, torque control, or position control. This makes the system expensive, complex, and less flexible. Moreover, most of these controllers are imported, which increases cost and limits customization options for local needs. There is no single intelligent controller available that can handle multiple control modes and can be used for various applications. To solve this problem, a universal AIbased BLDC motor controller is needed that can automatically adapt its control parameters, reduce hardware costs, import duties, and improve reliability. 
+Description 	This project aims to design and develop an Intelligent BLDC Motor Controller Using Machine Learning, capable of operating in multiple modes, including speed, torque, and position control. The controller will be suitable for a wide range of applications such as robotics, electric vehicles, and industrial automation. The system will utilize sensors like Hall sensors and encoders to provide accurate feedback, ensuring smooth motor performance. 
+A key feature of this project is the integration of machine learning algorithms to enhance the controller's adaptability and efficiency. Specifically, a machine learning model will be trained using Python to predict the rotor position from current and voltage waveforms. This predictive capability will allow the controller to adjust commutation timing dynamically, optimizing performance across various load conditions. 
+The hardware will be based on a microcontroller with appropriate driver circuitry, current and voltage sensors, and communication interfaces. A user-friendly interface or IoT-based dashboard will enable users to monitor and control motor parameters such as speed, torque, and temperature in real time. By combining control systems, power electronics, and artificial intelligence, this project will deliver a single, adaptable controller that is cost-effective and easy to implement across multiple domains without the need for hardware modifications. 
+ 
+ 
+Methodology 	The methodology of this project follows a structured approach to design, develop, and test an 
+intelligent BLDC motor controller capable of working in multiple control modes. The process includes both hardware and software development stages, supported by research and testing. 
+ 
+ 
+ 
+1.	Research and Requirement Analysis: 
+In this stage, existing BLDC motor controllers and AI-based control techniques are studied. Based on this research, the system requirements, such as power rating, control modes, sensing methods, and safety features, are finalized. 
+ 
+2.	System Design: 
+A	universal controller architecture is designed using a suitable microcontroller. The design includes an inverter bridge, driver circuitry, sensors for current, voltage, and temperature, and feedback components such as Hall sensors or encoders. 
+3.	Hardware Development: 
+The controller hardware will be developed, including circuit design, PCB layout, and testing of individual modules. Protection features such as over-current, over-voltage, and thermal shutdown will be implemented. 
+4.	Firmware and Control Algorithm Development: 
+The firmware will be developed to manage motor control operations like speed, torque, and position control. Control loops and PWM generation will be programmed on the microcontroller. At this stage, we aim to test different algorithms and choose the most stable and efficient ones during implementation. 
+5.	AI Integration: 
+Artificial intelligence will be integrated to make the controller adaptive and reliable. The AI system will help tune control parameters automatically and detect possible faults based on sensor data. 
+6.	Machine Learning: 
+Implement a machine learning model, trained using Python, to predict rotor position based on current and voltage waveforms. This model will enable dynamic adjustment of commutation timing, enhancing efficiency and responsiveness across different operational scenarios. 
+7.	Testing and Validation: 
+The complete system will be tested on different BLDC motors under various load conditions. The controller’s performance will be evaluated based on accuracy, response time, and adaptability in different applications. 
+8.	User Interface and IoT Monitoring: 
+A	simple interface or IoT-based dashboard will be created to allow users to monitor and control motor parameters like speed, torque, and temperature in real time. 
+  
+  
+Figure 1: Basic Circuit Diagram 
+Expected Outcomes 	•	A functional Intelligent BLDC Motor Controller Using Machine Learning capable of operating in multiple modes like Speed, Torque, and Position. 
+•	Adaptive control performance using AI algorithms that can automatically tune control parameters for different load conditions. 
+•	A cost-effective and locally manufacturable controller that reduces dependence on imported BLDC drives. 
+•	A modular hardware design suitable for use in various domains such as electric vehicles, robotics, and industrial automation. 
+•	A user-friendly interface or IoT dashboard for real-time monitoring and control of motor parameters. 
+•	Valuable hands-on experience in control systems, power electronics, and embedded programming for all team members. 
+•	Incorporation of machine-learning/AI techniques that enable predictive and adaptive control, improving efficiency and response times in varying load conditions. 
+Impact on 
+Society  	This project will have a positive impact on society by promoting local innovation and reducing dependency on imported motor controllers. By developing a smart and affordable BLDC motor controller that can be manufactured in Pakistan, it will encourage local industries, startups, and educational institutions to adopt homegrown solutions. This will help lower costs for automation and electric vehicle projects, making advanced technology more accessible. 
+Additionally, the project will help students and engineers gain practical knowledge in modern control systems, artificial intelligence, and embedded electronics, which can lead to new research opportunities and job creation. Overall, this project supports Pakistan’s progress toward self-reliance in technology and strengthens the link between education, industry, and national development. 
+ 
+Environment and 
+Sustainability 	The proposed project supports environmental protection and sustainable technological growth by promoting energy-efficient motor control systems. BLDC motors are known for their high efficiency and lower power losses compared to traditional DC motors, which helps reduce overall energy consumption. By designing a smart and adaptive controller, the system ensures optimal motor performance, minimizing wasted energy and extending equipment life. 
+Local development and manufacturing of such controllers also contribute to reducing the environmental footprint associated with importing and shipping electronics. The project encourages the use of intelligent drives in electric vehicles and automation systems, which supports a shift toward cleaner and greener technologies. 
+This project aligns with several United Nations Sustainable Development Goals (SDGs), including: 
+•	SDG 7: Affordable and Clean Energy 
+•	SDG 8: Decent Work and Economic Growth 
+•	SDG 9: Industry, Innovation, and Infrastructure 
+•	SDG 12: Responsible Consumption and Production 
+•	SDG 13: Climate Action 
+By integrating AI and sustainable design practices, this project promotes both technological advancement and environmental responsibility for a better and cleaner future. 
+ 
+Tools 
+Required 	MATLAB (Simulink), DMM, Wires, Altium Design Suite, Oscilloscope, Function generator, Soldering Station, Basic Electronic Tools. 
+ 
+Tools to be arranged 	Lab  facilities 
+ 
+ 
+Consumables Required 	Inductors, Capacitors, Connecting Wires, Thyristor, Resistors, Vero Board  e.t.c. 
+ 
+ 
+Pre-Requisite Knowledge 	Strong Concepts in: 
+	• 	Power Systems (must) 
+	• 	DC Distribution Systems (must) 
+	• 	MATLAB (Simulink)  (must) 
+	• 	Circuit Designing (must) 
+	• 	 PCB Design 
+	• 	Electrical Machines 
+	• 	Machine Learning 
+ 
+Task 
+Breakdown 	1. 
+2. 	Proposal Submission Project Presentation 
+	3. 	Literature Review 
+	4. 	Simulation 
+	5. 	Hardware 
+	6. 	Hardware & Thesis 
+	7. 	Thesis Writing 
+	8. 	Research Paper Writing 
+Week 	7th 5-6 	7th 7-8 	8th 1-2 	8th 3-4 	8th 5-6 	8th 7-8 	8th 9-10 	8th 11-12 	8th 13-14 	8th 15-16 
+Task 1 	Proposal Writing 	Proposal Submission 	 	 	 	 	 	 	 	 
+Task 2 	 	Project Presentation 	Project Presentation 	 	 	 	 	 	 	 
+Task 3 	 	 	 	Literature Review 	Literature Review 	 	 	 	 	 
+Task 4 	 	 	 	 	Simulation 	Simulation 	Simulation 	 	 	 
+Task 5 	 	 	 	 	Hardware 	Hardware 	Hardware 	 	 	 
+Task 6 	 	 	 	 	 	Thesis Writing 	Thesis Writing 	Thesis Writing 	 	 
+Task 7 	 	 	 	 	 	 	 	 	Thesis Writing 	 
+Task 8 	 	 	 	 	 	 	 	 	 	Research 
+Paper 
+Writing 
+ 
